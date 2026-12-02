@@ -4,7 +4,7 @@ use std::process::Command;
 #[test]
 fn sample_ts_transpiles_to_javascript_that_runs_under_node() {
     let ts = include_str!("sample.ts");
-    let js = rs_typescript::transpile(ts);
+    let js = rtypescript::transpile(ts);
     // 型だけの構文が残っていない
     for leftover in ["interface ", "implements", "abstract", "declare ", ": number", "satisfies", "import type", "type Id"] {
         assert!(!js.contains(leftover), "`{leftover}` が残っている:\n{js}");
@@ -18,7 +18,7 @@ fn sample_ts_transpiles_to_javascript_that_runs_under_node() {
     }
     // import 行はモジュール解決が要るので落とし、ESM として実行する
     let body: String = js.lines().filter(|l| !l.trim_start().starts_with("import ")).collect::<Vec<_>>().join("\n");
-    let dir = std::env::temp_dir().join("rs_typescript_sample");
+    let dir = std::env::temp_dir().join("rtypescript_sample");
     std::fs::create_dir_all(&dir).unwrap();
     let file = dir.join("sample.mjs");
     std::fs::write(&file, body).unwrap();
