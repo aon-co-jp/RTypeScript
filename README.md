@@ -19,7 +19,7 @@ assert_eq!(js, "function add(a, b) { return a + b; }");
 
 `RPoem` / `RPoRea` と一緒に、**Rust だけで Web サイト・Web アプリ・アプリを作る**ための部品の1つです。
 組み合わせて使う仲間: [`rhtml5`](https://github.com/aon-co-jp/rhtml5)(HTML5)・[`rcss3`](https://github.com/aon-co-jp/rcss3)(CSS3)・
-[`RS-JavaScript`](https://github.com/aon-co-jp/RS-JavaScript)(JS実行エンジン、雛形)。方針は「HTML5/CSS3 の使用量は極力少なく、
+[`RJavaScript`](https://github.com/aon-co-jp/RJavaScript)(JS実行エンジン、雛形)。方針は「HTML5/CSS3 の使用量は極力少なく、
 tokio や WASM を適材適所で使い、REST は使わない(Connect/gRPC)」。この crate は TypeScript を JS にする側(型を除く)を受け持ちます。
 
 ## 対応範囲
@@ -45,7 +45,7 @@ tokio や WASM を適材適所で使い、REST は使わない(Connect/gRPC)」�
 
 ## Overview (English)
 
-Part of the Rust-only web stack used with `RPoem` / `RPoRea`, together with `rhtml5` (HTML5), `rcss3` (CSS3) and `RS-JavaScript`. This crate strips
+Part of the Rust-only web stack used with `RPoem` / `RPoRea`, together with `rhtml5` (HTML5), `rcss3` (CSS3) and `RJavaScript`. This crate strips
 TypeScript-only syntax and expands the constructs that exist at run time (parameter properties, `enum`, `namespace`) so the output is plain JavaScript.
 It is a heuristic token transformer, not a type checker. Supported: annotations, `interface`/`type`, generics, `as`/`satisfies`/`!`, `import type`,
 `declare`, `abstract`, `implements`, multi-declarator `let`, rest parameters. Verified by transpiling `tests/sample.ts` and running the result under Node.
