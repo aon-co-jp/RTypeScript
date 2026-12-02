@@ -1,11 +1,11 @@
 [package]
-name = "rs-typescript"
-description = "RS-TypeScript (formerly RTypeScript): a from-scratch Rust TypeScript-subset tokenizer + type-annotation-stripping transpiler (TS-like syntax -> JS), part of the RHTML/RCSS/RS-TypeScript/RS-BootStrap/RS-JavaScript stack's client-logic layer."
+name = "rtypescript"
+description = "RTypeScript (formerly RTypeScript): a from-scratch Rust TypeScript-subset tokenizer + type-annotation-stripping transpiler (TS-like syntax -> JS), part of the RHTML/RCSS/RTypeScript/RBootStrap/RJavaScript stack's client-logic layer."
 version = "0.1.0"
 edition = "2021"
 rust-version = "1.75"
 license = "Apache-2.0 OR MIT"
-repository = "https://github.com/aon-co-jp/RS-TypeScript"
+repository = "https://github.com/aon-co-jp/RTypeScript"
 
 [lints.rust]
 unsafe_code = "deny"
