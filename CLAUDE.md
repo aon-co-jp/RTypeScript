@@ -236,3 +236,11 @@ Require runtime validation of external values even when declarations compile.
 型宣言がコンパイルできても外部値は実行時に検証します。
 
 Check [PORTING.md](PORTING.md) and [POLICY.md](POLICY.md). Keep proposals separate from measured results. / 設計案と実測結果を区別します。 [AGENTS.md](AGENTS.md)
+
+## Open choice / 未決の選択肢
+
+Compare a single approach with a hybrid and selective reuse. Explain the added maintenance cost for solo and team projects. Keep the following trial provisional. / 単独採用、併用、長所だけを取り入れる案を比較し、個人・チーム別に保守負担を示します。以下は未決の試行案です。
+
+Generate shared contracts and handwrite only UI mappings. Check schema changes and malformed runtime events.
+
+共有契約は生成し、UI への対応付けだけ手書きで試します。スキーマ変更と不正イベントで検証します。
