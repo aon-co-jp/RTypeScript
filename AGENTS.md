@@ -13,3 +13,13 @@ Report type checking and code emission independently.
 型検査とコード生成の結果を別々に報告します。
 
 Keep API changes backward compatible and versionless. Do not introduce REST. Report checks run and checks skipped. Keep existing translations aligned. Ask before adding README.japan.md.
+
+## RTypeScript — proposal review / 設計案の確認
+
+Require runtime validation of external values even when declarations compile.
+
+型宣言がコンパイルできても外部値は実行時に検証します。
+
+Check [PORTING.md](PORTING.md) and [POLICY.md](POLICY.md). Keep proposals separate from measured results. / 設計案と実測結果を区別します。 Maintain existing README translations together. / 既存の各言語版 README を同期します。
+
+[Reaxt](https://github.com/aon-co-jp/Reaxt/blob/main/HYBRID.md) · [Rnpm](https://github.com/aon-co-jp/Rnpm)
