@@ -35,3 +35,17 @@ Require runtime validation of external values even when declarations compile.
 型宣言がコンパイルできても外部値は実行時に検証します。
 
 [Reaxt](https://github.com/aon-co-jp/Reaxt/blob/main/HYBRID.md) · [Rnpm](https://github.com/aon-co-jp/Rnpm)
+
+## Open choice / 未決の選択肢
+
+Generated types reduce drift but require regeneration. Handwritten adapters can narrow a large interface but need maintenance.
+
+型生成はずれを減らせますが再生成が必要です。手書きアダプターは大きなインターフェースを絞れますが保守が増えます。
+
+**Trial proposal / 試行案**
+
+Generate shared contracts and handwrite only UI mappings. Check schema changes and malformed runtime events.
+
+共有契約は生成し、UI への対応付けだけ手書きで試します。スキーマ変更と不正イベントで検証します。
+
+Record the baseline, identical input, observed difference and reversal condition. / 基準構成、共通入力、実測差、元に戻す条件を記録します。
