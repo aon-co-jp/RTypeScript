@@ -23,3 +23,15 @@ Use a typed function and an invalid call. Compare diagnostics, then run the emit
 型注釈付き関数と不正な呼び出しで診断を比較し、正常例から生成した JavaScript を実行します。
 
 Record the revision, environment, expected and actual results. / 対象コミット、環境、期待値、実測値を記録します。
+
+## RTypeScript — proposed migration trial / 移行試験案
+
+For a proposed editor adapter, describe typed input, change events and disposal. Compare valid and malformed event payloads at runtime.
+
+Require runtime validation of external values even when declarations compile.
+
+エディター連携案では入力、変更イベント、破棄の型を定義し、正常なイベントと不正なイベントを実行時に比較します。
+
+型宣言がコンパイルできても外部値は実行時に検証します。
+
+[Reaxt](https://github.com/aon-co-jp/Reaxt/blob/main/HYBRID.md) · [Rnpm](https://github.com/aon-co-jp/Rnpm)
