@@ -191,3 +191,11 @@ Use a typed function and an invalid call. Compare diagnostics, then run the emit
 型注釈付き関数と不正な呼び出しで診断を比較し、正常例から生成した JavaScript を実行します。
 
 [PORTING.md](PORTING.md) · [POLICY.md](POLICY.md) · [AGENTS.md](AGENTS.md)
+
+## Design proposal / 設計案
+
+For a proposed editor adapter, describe typed input, change events and disposal. Compare valid and malformed event payloads at runtime.
+
+エディター連携案では入力、変更イベント、破棄の型を定義し、正常なイベントと不正なイベントを実行時に比較します。
+
+[Reaxt](https://github.com/aon-co-jp/Reaxt/blob/main/HYBRID.md) · [Rnpm](https://github.com/aon-co-jp/Rnpm)

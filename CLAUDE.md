@@ -228,3 +228,11 @@ Report type checking and code emission independently.
 型検査とコード生成の結果を別々に報告します。
 
 Use the checks in [AGENTS.md](AGENTS.md) for Claude, ChatGPT and Codex. / Claude、ChatGPT、Codex で同じ確認手順を使います。
+
+## RTypeScript — proposal review / 設計案の確認
+
+Require runtime validation of external values even when declarations compile.
+
+型宣言がコンパイルできても外部値は実行時に検証します。
+
+Check [PORTING.md](PORTING.md) and [POLICY.md](POLICY.md). Keep proposals separate from measured results. / 設計案と実測結果を区別します。 [AGENTS.md](AGENTS.md)
